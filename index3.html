@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game</title>
+    <link rel="stylesheet" href="/last.css" />
+  </head>
+
+  <body>
+    <div class="bigboss">
+      <div id="start" class="screen active">
+        <h1>Quiz Game</h1>
+        <p>Have Fun!</p>
+        <button id="start-btn">Start</button>
+      </div>
+
+      <div id="quiz" class="screen">
+        <div class="question-header">
+          <h2 id="question-text"></h2>
+
+          <p>
+            Question <span id="current-question">1</span> of
+            <span id="total-questions">8</span>
+          </p>
+        </div>
+
+        <div id="answers"></div>
+
+        <button id="result-btn" style="padding: 10px; margin: 10px">
+          Restart
+        </button>
+
+        <div class="progress-container">
+          <div id="progress-bar"></div>
+        </div>
+      </div>
+
+      <div id="result" class="screen">
+        <h2 id="final-score"></h2>
+        <div id="result-message">Good job!</div>
+
+        <p id="progress-text">0%</p>
+
+        <button id="home-btn" style="padding: 10px; margin: 10px">Home</button>
+      </div>
+    </div>
+    <script src="/quiz.js"></script>
+  </body>
+</html>
